@@ -18,7 +18,7 @@
 
 ---
 
-###  Tech Stack & Skills
+###  Tech Stack
 
 - **Languages:** Java, Python, JavaScript, HTML, CSS, SQL
 - **Frameworks & Databases:** Servlets, JSP, JDBC, MySQL, Django
