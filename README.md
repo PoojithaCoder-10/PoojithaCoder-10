@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/poojitha-devireddy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://poojithacoder-10.github.io/Personal_Portfolio_PoojithaDevireddy/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:devireddypoojithal@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:devireddypoojitha1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -40,4 +40,4 @@
 
 - **LinkedIn:** [poojithadevireddy](https://linkedin.com/in/poojithadevireddy)
 - **Portfolio:** [Poojitha's Live Portfolio](https://poojithacoder-10.github.io/Personal_Portfolio_PoojithaDevireddy/)
-- **Email:** devireddypoojithal@gmail.com
+- **Email:** devireddypoojitha1@gmail.com
