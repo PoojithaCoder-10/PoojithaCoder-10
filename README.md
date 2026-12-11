@@ -38,6 +38,6 @@
 
 ###  Connect with Me
 
-- **LinkedIn:** [poojithadevireddy](https://linkedin.com/in/poojitha-devireddy)
+- **LinkedIn:** [PoojithaDevireddy](https://linkedin.com/in/poojitha-devireddy)
 - **Portfolio:** [Poojitha's Live Portfolio](https://poojithacoder-10.github.io/Personal_Portfolio_PoojithaDevireddy/)
 - **Email:** devireddypoojitha1@gmail.com
